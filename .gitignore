@@ -1,0 +1,36 @@
+# Environment & secrets
+.env
+*.env.local
+local.properties
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+**/build/
+*.iml
+
+# Android / Gradle
+.gradle/
+**/.gradle/
+*.apk
+*.aab
+*.ap_
+
+# iOS / Xcode
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+
+# Node / Assistant Server
+node_modules/
+**/node_modules/
+
+# Arduino / ESP32 build artifacts
+*.bin
+*.elf
+*.map
+*.partitions.bin
